@@ -4,7 +4,7 @@
 
 - [Hello World HTML!](#hello-world-html)
 - [Hello World PHP!](#hello-world-php)
-- [How does PHP Desktop work?](##how-does-phpbrowserbox-work)
+- [How does PHP Desktop work?](#how-does-phpbrowserbox-work)
 - [Should I use PHP 7.3 or newer?](#should-i-use-php-73-or-newer)
 - [PHP Support Packs](#php-support-packs)
 - [Useful tools](#useful-tools)
@@ -72,19 +72,8 @@ There are support packages created already for php 7.3+, you need to identify th
 
 ## PHP Support Packs
 
-Earlier versions of PHPBrowserBox usually come with one version of php support out of the box. But due to file-size and the need to support the version of PHP that you require for your application, different support packs have been downloaded that you can readily download into your PHPBrowserBox setup.
+Learn more about the [support packages here]()
 
-#### Available packages are:
-1. [php 7.0 support]()
-2. [php 7.3 support]()
-3. [php 7.4 support]()
-4. [php 8.0 support]()
-5. [php 8.1 support]()
-5. [php 8.2 support]()
-
-Each php support pack is made up of bin folder which contains 3 folders apache, mysql, php. This is typical LAMP setup.
-
-Please install VC_redist in the "phpbrowserbox/app/dist" directory compatible with your system. Without this installed on a PC, PHP may not work.
 
 The Apache are downloaded from - https://www.apachelounge.com/download/.
 MySQL Binaries are downloaded from - https://dev.mysql.com/downloads/mysql/
