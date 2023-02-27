@@ -133,7 +133,7 @@ The main settings are inside application.json:
 ```
 {
 	"main": "/startup/index.html",
-	"baseUrl": "/info.php",
+	"baseUrl": "/",
 	"devtools": false,
 	"apache_port": 81,
 	"mysql_port": 3308,
@@ -152,7 +152,7 @@ The main settings are inside application.json:
 3. devtools: This determines whether the application should start with devtools loaded or not. You can launch devtools with "F12" key normally.
 4. apache_port: The port to load the apache server. This ensures that there is no conflict with an existing server.
 5. mysql_port: This is the default mysql_port. You can change this to avoid clashing with any other mysql running. Normal port for mysql is 3306.
-6. loading_delay: This is the time delay between loading the baseUrl after the startup html is loaded.
+6. loading_delay: This is the time delay in milliseconds between loading the baseUrl after the startup html is loaded.
 7. autoHideMenuBar: This determines if the menu of the application loads or not. Note that CTRL+R will cause page refresh.
 
 
