@@ -1,4 +1,4 @@
-Welcome to the phpbrowserbox wiki!
+Welcome to the PHPBrowserBox wiki!
 ### Support
 
 Please ask questions and report problems on the support page. Do not ask questions in the Issue Tracker. It is best to discuss issue first on the support page first before creating an issue in the tracker.
