@@ -24,7 +24,7 @@ Clone git [repository](https://github.com/dhtml/phpbrowserbox)
   1. Navigate to the project folder in your terminal
   2. npm install (or yarn install)
   3. npm start
-  4. Run phpdesktop-chrome.exe executable
+  4. Run phpbrowserbox.exe executable
 
 ## Build phpbrowserbox executable
   1. Execute the command : npm build:win

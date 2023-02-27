@@ -11,6 +11,7 @@ Current Structure
 	"apache_port": 81,
 	"mysql_port": 3308,
 	"loading_delay": 3000,
+  "nodeIntegration": false,
 	"autoHideMenuBar": true,
 	"config": {
 		"startup": true,
@@ -48,6 +49,10 @@ The port to load the mysql server. You can change this to avoid clashing with an
 ### devtools
 Default value: false
 If set to true, chrome devtools will load inside the browser. You can trigger devtools by pressing "F12" function key when PHPBrowserBox is fully loaded.
+
+### nodeIntegration
+Default value: false
+If set to true, this will enable your application to support NODE Modules in the frontend JS.
 
 ### loading_delay
 Default value: 3000

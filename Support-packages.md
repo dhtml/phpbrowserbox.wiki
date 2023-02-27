@@ -1,9 +1,9 @@
-This page describes how PHPBrowserBox is able to support multiple versions of PHP via the Support Packages.
+This page describes how PHPBrowserBox is able to support multiple versions of PHP, MySQL and Apache via the Support Packages.
 
 **Table of Contents**
 
 - [What Are Support Packages!](#what-are-support-packages)
-- [Support Package Structure!](#hsupport-package-structure)
+- [Support Package Structure!](#support-package-structure)
 - [Download Support Package](#download-support-package)
 - [Install Support Package](#install-support-package)
 - [Update Support Package](#update-support-package)
@@ -17,6 +17,19 @@ The support packages are not compulsory if you just wish to run HTML. And if you
 
 ## Support Package Structure!
 You can take a look at the folder structure of the application to figure out how the support package fits into the application.
+
+Take note: inside each of the binary, there are specific configuration files for each of the softwares:
+
+1. Apache : app/bin/apache/conf/httpd.conf.phpbrowserbox (will replace httpd.conf at run-time)
+2. PHP : app/bin/php/php.ini.phpbrowserbox (will replace php.ini at run-time)
+3. MySQL : app/bin/mysql/my.ini.phpbrowserbox (will replace my.ini at run-time)
+
+These configuration files are slightly different in each support packs, and they are the ones used by PHPBrowserBox at run-time. To configure those softwares, do your configuration inside those files above and any other place.
+
+There are 2 main variables used in these configuration files:
+1. %mysql_port% : which specify the port setup to run MySQL inside the application.json config file. This means you can use a different port from the default 3306 for MySQL.
+2. %phpbrowserbox% : this is the root path of the phpbrowserbox at run-time.
+
 
 ## Download Support Package!
 You can download any of the available support packages:

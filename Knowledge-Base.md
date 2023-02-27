@@ -1,5 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**
 
 - [Hello World HTML!](#hello-world-html)
@@ -17,7 +15,7 @@
 - [Can I use PHPBrowserBox in a commercial closed sourced project?](#can-i-use-php-desktop-in-a-commercial-closed-sourced-project)
 - [Url rewriting support](#url-rewriting-support)
 - [Problem running PHP script](#problem-running-php-script)
-- [mail() function doesn't work](#mail-function-doesnt-work)
+- [Troubleshooting](Troubleshooting)
 
 
 ## Hello World HTML!
@@ -57,7 +55,7 @@
 
     7. When you're done playing with the default scripts clear the htdocs/ directory and copy your own PHP scripts. If you're using a PHP framework then see the [PHP frameworks support](PHP-frameworks-support) wiki page that provides step by step instructions for configuring many popular frameworks.
 
-## How does PHPBrowserBox work?
+## How does PHPBrowserBox work!
 
 First, an [Electron App](https://electronjs.org) is started. This will start the desktop app, and will optionally load a startup html page (if it is enabled).
 Next, it will start [MySQL]() in the background if enabled from the config. The next is line is [Apache Server]() if this is enabled.
@@ -72,27 +70,7 @@ There are support packages created already for php 7.3+, you need to identify th
 
 ## PHP Support Packs
 
-Learn more about the [support packages here]()
-
-
-The Apache are downloaded from - https://www.apachelounge.com/download/.
-MySQL Binaries are downloaded from - https://dev.mysql.com/downloads/mysql/
-PHP Binaries are downloaded from - https://windows.php.net/downloads/releases/archives/
-
-To replace the binaries inside any support package, just download fresh ones into the folder but ensure you follow the version.
-
-Take note: inside each of the binary, there are specific configuration files for each of the softwares:
-
-1. Apache : app/bin/apache/conf/httpd.conf.phpbrowserbox (will replace httpd.conf at run-time)
-2. PHP : app/bin/php/php.ini.phpbrowserbox (will replace php.ini at run-time)
-3. MySQL : app/bin/mysql/my.ini.phpbrowserbox (will replace my.ini at run-time)
-
-These configuration files are slightly different in each support packs, and they are the ones used by PHPBrowserBox at run-time. To configure those softwares, do your configuration inside those files above and any other place.
-
-There are 2 main variables used in these configuration files:
-1. %mysql_port% : which specify the port setup to run MySQL inside the application.json config file. This means you can use a different port from the default 3306 for MySQL.
-2. %phpbrowserbox% : this is the root path of the phpbrowserbox at run-time.
-
+Learn more about the [support packages here](Support-packages). These support packages are what makes PHPBrowserBox support different versions of PHP, MySQL and Apache.
 
 ## Useful tools
 
@@ -117,33 +95,7 @@ You can load custom php extensions, thus you can use many of the available php e
 
 ## Settings
 
-The main settings are inside application.json:
-
-```
-{
-	"main": "/startup/index.html",
-	"baseUrl": "/",
-	"devtools": false,
-	"apache_port": 81,
-	"mysql_port": 3308,
-	"loading_delay": 3000,
-	"autoHideMenuBar": true,
-	"config": {
-		"startup": true,
-		"apache": false,
-		"mysql": false
-	}
-}
-```
-
-1. main: The location of the startup html page.
-2. baseUrl : The baseUrl of the php application
-3. devtools: This determines whether the application should start with devtools loaded or not. You can launch devtools with "F12" key normally.
-4. apache_port: The port to load the apache server. This ensures that there is no conflict with an existing server.
-5. mysql_port: This is the default mysql_port. You can change this to avoid clashing with any other mysql running. Normal port for mysql is 3306.
-6. loading_delay: This is the time delay in milliseconds between loading the baseUrl after the startup html is loaded.
-7. autoHideMenuBar: This determines if the menu of the application loads or not. Note that CTRL+R will cause page refresh.
-
+The main settings are inside application.json. To learn more [click here](Settings)
 
 ## Application name
 
@@ -169,10 +121,6 @@ PHPBrowserBox doesn't provide a single executable file, but that shouldn't be a 
   * [Squirrel Windows](https://github.com/Squirrel/Squirrel.Windows) - An installation and update framework (auto updater) for Windows desktop apps
   * [Inno Setup](http://www.jrsoftware.org/isinfo.php) + [Inno Script Studio](https://www.kymoto.org/products/inno-script-studio/overview) (see also [ISTool](http://sourceforge.net/projects/istool/)).
   * [NSIS installer](http://nsis.sourceforge.net/Main_Page) + [HM NSIS Edit](http://hmne.sourceforge.net/).
-
-
-Details on how Auto Updater should work see this post: https://groups.google.com/d/msg/phpdesktop/CfZqiI3eMPY/2LNHbhkxumgJ
-
 
 
 ## How To use MySQL?
