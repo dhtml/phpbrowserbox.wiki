@@ -4,9 +4,9 @@
 
 - [Hello World HTML!](#hello-world-html)
 - [Hello World PHP!](#hello-world-php)
-- [How does PHP Desktop work?](#how-does-php-browserbox-work)
+- [How does PHP Desktop work?](##how-does-phpbrowserbox-work)
 - [Should I use PHP 7.3 or newer?](#should-i-use-php-73-or-newer)
-- [PHP interpreter & extensions](#php-interpreter)
+- [PHP Support Packs](#php-support-packs)
 - [Useful tools](#useful-tools)
 - [How do I protect PHP sources in the "htdocs" directory?](#how-do-i-protect-php-sources-in-the-htdocs-directory)
 - [Settings](#settings)
@@ -14,12 +14,10 @@
 - [Application details](#application-details)
 - [Application installer](#application-installer)
 - [How to use MySQL?](#how-to-use-mysql)
-- [Can I use PHPBrowserBox in a commercial closed sourced project?](#can-i-use-php-browserbox-in-a-commercial-closed-sourced-project)
+- [Can I use PHPBrowserBox in a commercial closed sourced project?](#can-i-use-php-desktop-in-a-commercial-closed-sourced-project)
 - [Url rewriting support](#url-rewriting-support)
 - [Problem running PHP script](#problem-running-php-script)
 - [mail() function doesn't work](#mail-function-doesnt-work)
-- [Deployment issues](#deployment-issues)
-- [Problems with cache](#problems-with-cache)
 
 
 ## Hello World HTML!
