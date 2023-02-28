@@ -1,4 +1,4 @@
-## Download Center
+## PHPBrowserBox Download Guide
 
 You can download PHPBrowserBox from [Releases](https://github.com/dhtml/phpbrowserbox/releases)
 Before you download you need to understand what you are downloading.
