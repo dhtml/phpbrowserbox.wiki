@@ -4,7 +4,6 @@ PHPBrowserBox is an open source project for developing native desktop GUI applic
 
 ![3 ](https://user-images.githubusercontent.com/948100/221455215-802497e3-051d-415f-b109-4e3ed24b1bae.png)
 
-
 ### Support
 
 Please ask questions and report problems on the support page. Do not ask questions in the Issue Tracker. It is best to discuss issue first on the support page first before creating an issue in the tracker.
@@ -24,10 +23,9 @@ Please ask questions and report problems on the support page. Do not ask questio
 ### PHPBrowserBox
 
 - [Download PHPBrowserBox](Download-Phpbrowserbox)
-- [PHPBrowserBox settings](Phpbrowserbox-settings)
-- [Changelog Chrome](Changelog-Phpbrowserbox)
+- [Changelog PHPBrowserBox](Changelog-Phpbrowserbox)
 
 ### Build / Debug
 
 - [Build on Windows](Build-on-Windows)
-- [Debug on Windows](Debug-on-Windows)
+- [Debug on Windows](Troubleshooting)
