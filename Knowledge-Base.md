@@ -2,6 +2,7 @@
 
 - [Hello World HTML!](#hello-world-html)
 - [Hello World PHP!](#hello-world-php)
+- [How Do I Setup Wordpress!](#how-do-i-setup-wordpress)
 - [How does PHP Desktop work?](#how-does-phpbrowserbox-work)
 - [Should I use PHP 7.3 or newer?](#should-i-use-php-73-or-newer)
 - [PHP Support Packs](#php-support-packs)
@@ -12,6 +13,7 @@
 - [Application details](#application-details)
 - [Application installer](#application-installer)
 - [How to use MySQL?](#how-to-use-mysql)
+- [How to use PHPMyAdmin?](#how-to-use-phpmyadmin)
 - [Can I use PHPBrowserBox in a commercial closed sourced project?](#can-i-use-php-desktop-in-a-commercial-closed-sourced-project)
 - [Url rewriting support](#url-rewriting-support)
 - [Problem running PHP script](#problem-running-php-script)
@@ -58,10 +60,22 @@
 
     7. When you're done playing with the default scripts clear the htdocs/ directory and copy your own PHP scripts. If you're using a PHP framework then see the [PHP frameworks support](PHP-frameworks-support) wiki page that provides step by step instructions for configuring many popular frameworks.
 
+## How Do I Setup Wordpress
+
+Quite by accident, in the course of setting up PHPBrowserBox 5.0. I used a wordpress setup to test it, and I felt this is a good way to do test the entire stack from PHP to MySQL.
+
+So in order to do this, all I needed do was to:
+
+- Create a database using the command console. You can also use [PHPMyAdmin](#how-to-use-phpmyadmin).
+- I downloaded wordpress zip file, and extracted it into the htdocs folder
+- I configured the settings to enable php and mysql
+- That is all, starting PHPBrowserBox in this mode will run wordpress
+
 ## How does PHPBrowserBox work!
 
 First, an [Electron App](https://electronjs.org) is started. This will start the desktop app, and will optionally load a startup html page (if it is enabled).
-Next, it will start [MySQL]() in the background if enabled from the config. The next is line is [Apache Server]() if this is enabled.
+Next, it will start [MySQL](#how-to-use-mysql) in the background if enabled from the config.
+The next is line is [Apache Server](Settings) if this is enabled.
 Finally, baseUrl is loaded to replace the startup page once the apache server is fully loaded and initialised.
 
 This browser does not have any Back/Forward buttons or other visible controls that would identify it as a web browser. It is not required for the Google Chrome browser to be installed on user's computer, as it is embedded in phpbrowserbox binaries with no external dependencies.
@@ -138,6 +152,14 @@ UserName: admin
 Password: password
 Port: The port will depend on your setting of application.json but default setting is port 81.
 To configure this in wordpress for example, your host config will be **localhost:81**
+
+## How To use PHPMyAdmin?
+
+You can download phpmyadmin into your "htdocs folder" and have it in the path "htdocs/phpmyadmin".
+
+After starting your PHPBrowserBox, you can then run your PHPMyAdmin inside an external browser using:
+http://localhost:81/phpbrowserbox
+Note that 81 should change to the port you are running the apache on, see [port config here](Settings)
 
 #### Connecting to MySQL Console
 
