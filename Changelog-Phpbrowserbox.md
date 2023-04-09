@@ -1,5 +1,14 @@
 Release notes for PHPBrowserBox
 
+Version 6.0 - released on April 9, 2023
+    * Introduces bbconsole : a special console for controlling and troubleshooting the server component
+    * Supports Apache, PHP, MySQL
+    * Support php versions : 8.2, 8.1, 8.0, 7.4, 7.3, 7.2, 7.1, 7.0, 5.6, 5.5
+    * Introduces phpmyadmin support for php 7.1 to 8.2
+    * Introduces phpliteadmin for managing sqlite databases
+    * Fixes issue of speed, it is much faster than version 5.0.
+    * Removed support for NODE.JS applications directly.
+
 Version 5.0 - released on February 28, 2023
     * Introduces electronjs build tools
     * Supports Apache, PHP, MySQL
