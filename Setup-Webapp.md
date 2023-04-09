@@ -106,7 +106,7 @@ There is no special preparation for setting up laravel, but you can do the follo
 * Step 2: start bbcpanel
 * Step 3: start server from bbcpanel
 * Step 4: launch phpmyadmin from the bbcpanel to create your database
-* Step 5: Run composer install. see [running composer](#running-composer-commands).
+* Step 5: Run composer install. see [running composer](#5-running-composer-commands).
 * step 6: click on "Home page" from bbcpanel to launch your browser to finish setting up wordpress inside
 * step 7: start phpbrowserbox normally
 
