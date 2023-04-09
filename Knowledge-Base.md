@@ -9,7 +9,7 @@ Welcome to PHPBrowserBox Knowledge Base.
 - PHPMailer, send emails without smtp server - https://github.com/PHPMailer/PHPMailer
 - ResourceHacker, edit icon embedded in exe - http://www.angusj.com/resourcehacker/
 
-## How do I protect PHP sources in the "htdocs" directory?
+## How do I protect PHP sources in the "www" directory?
 
 You can load custom php extensions, thus you can use many of the available php encoders such as:
 
