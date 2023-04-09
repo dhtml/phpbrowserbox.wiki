@@ -3,7 +3,7 @@
 This section guides you on how to setup regular HTML5 applications, PHP-only applications, PHP/MySQL applications, Frameworks like Laravel, CMSes like wordpress.
 
 **Table of Contents**
-  1. [Setup your Webdirectory Files](#1-setup-your-ebdirectory-files)
+  1. [Setup your Webdirectory Files](#1-setup-your-webdirectory-files)
 
   2. [Setting up mysql database](#2-setting-up-mysql-database)
 
