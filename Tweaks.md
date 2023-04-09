@@ -27,6 +27,7 @@ TITLE=PHPBrowserBox Application v6.0
 VERSION=6.0.0
 WIDTH=832
 HEIGHT=567
+DEVTOOLS=0
 SERVERALWAYSON=1
 ```
 
@@ -38,6 +39,9 @@ The configuration values are explained below:
 *WIDTH: the original width of the application
 
 *HEIGHT: the original height of the application
+
+DEVTOOLS: this is either true (1) or false (0). When set to 1, devtools will be loaded on startup.
+Note that you can start devtools at anytime by pressing control + shift + i.
 
 *SERVERALWAYSON: this is either true (1) or false (0). When set to 1, phpbrowserbox will not shut down the server when it is closed (unlike previous versions before 6.0 that automatically shutdown the server when you close). The result of this is a faster startup time next time you start phpbrowserbox.
 \

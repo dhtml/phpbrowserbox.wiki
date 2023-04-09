@@ -31,6 +31,7 @@ Note: unlike other regular LAMP servers, PHPBrowserBox can run from any director
 - [Working with BBConsole](Bbconsole)
 - [Working with BBServer](Bbserver)
 - [Working with BBCpanel](Bbcpanel)
+- [Working with BBWebkit](Bbwebkit)
 - [Knowledge Base](Knowledge-Base)
 
 ### PHPBrowserBox
