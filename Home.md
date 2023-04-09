@@ -1,5 +1,3 @@
-## Welcome to the PHPBrowserBox wiki!
-
 PHPBrowserBox is project that bridges the gap between desktop and web application by allowing you to convert your web application into a  native desktop GUI applications.
 
 It is basically like combining wamp or xampp server and google chrome into a single application.
@@ -48,4 +46,4 @@ Please ask questions and report problems on the support page. Do not ask questio
 ![php-8 2](https://user-images.githubusercontent.com/948100/221455117-641db17a-557f-4319-8b9e-cd77da7ead03.png)
 
 - [Knowledge Base](Knowledge-Base)
-- [PHP Desktop Forum](https://facebook.com/phpbrowserbox)
+- [PHP Support Page](https://facebook.com/phpbrowserbox)
