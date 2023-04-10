@@ -1,5 +1,8 @@
 ## Working with BBCpanel
 
+![bbcpanel](https://user-images.githubusercontent.com/948100/230895187-14dc47eb-dc8e-41c0-a553-60f497bfc76f.png)
+
+
 This is a new feature introduced in version 6.0 to act as a means of controlling and troubleshooting phpbrowserbox. 
 
 It is an addon like the console, which means you can remove them from the application when distributing your packaged application. 
