@@ -1,5 +1,8 @@
 ## Tweaking Phpbrowserbox
 
+![php-setup](https://user-images.githubusercontent.com/948100/230895364-519f0e18-61cb-489e-9c1e-5b1108ff6fee.png)
+
+
 This section guides you on how to tweak and configure phpbrowserbox.
 
 **Table of Contents**
