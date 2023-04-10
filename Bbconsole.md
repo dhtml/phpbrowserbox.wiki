@@ -1,5 +1,7 @@
 ## Working with BBConsole
 
+![bbconsole](https://user-images.githubusercontent.com/948100/230895117-2c3565ab-9101-418f-9286-af17578ddc63.png)
+
 This is a new add-on console app that comes with phpbrowserbox to allow troubleshooting and working generally on the CLI for CLI lovers.
 
 This console allows you to run commands from apache, mysql, php, windows commands, and custom commands e.g. to restart the server on the console is simply **bbrestart**.
