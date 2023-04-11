@@ -14,7 +14,7 @@ Welcome to PHPBrowserBox Knowledge Base.
 You can load custom php extensions, thus you can use many of the available php encoders such as:
 
 - Free
-  - [ColdevProLayer](http://coldev.blogspot.com/) - supports PHP 5.4, 5.5, 5.6, 7.0. The demo application bundle (testing_mod_php.rar) comes with PHP Desktop and PHP 7 and works out of the box. All downloads including extensions for other PHP versions are available [here](https://sourceforge.net/projects/coldev/files/PHP/ColdevProLayer/ColdevProLayer%20v1.0/).
+  - [ColdevProLayer](http://coldev.blogspot.com/) - supports PHP 5.4/5.5/5.6/7.0/7.1/7.2/7.3/8.02. All downloads including extensions for other PHP versions are available [here](https://sourceforge.net/projects/coldev/files/PHP/ColdevProLayer/ColdevProLayer%20v1.0/).
   - [PHTML Encoder](http://www.rssoftlab.com/phpenc.php) - standard version is free.
 - Commercial
   - [Ion Cube](http://www.ioncube.com/sa_encoder.php)
@@ -32,11 +32,11 @@ PHPBrowserBox doesn't provide a single executable file, but that shouldn't be a 
 - [NSIS installer](http://nsis.sourceforge.net/Main_Page) + [HM NSIS Edit](http://hmne.sourceforge.net/).
 
 
-## Can I use PHP Desktop in a commercial closed sourced project?
+## Can I use PHPBrowserBox in a commercial closed sourced project?
 
-Yes. PHP Desktop is released under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause) that is almost non-restrictive. The only requirements are that the contents of the [license.txt](../blob/master/src/license.txt) file is distributed along with your application in a plain readable form and that you mention in your product documentation that it uses the PHP Desktop framework.
+Yes. PHPBrowserBox is released under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause) that is almost non-restrictive. The only requirements are that the contents of the [license.txt](../blob/master/src/license.txt) file is distributed along with your application in a plain readable form and that you mention in your product documentation that it uses the PHPBrowserBox framework.
 
-Other third party libraries that PHP Desktop includes also use non-restrictive licenses that allow for commercial use:
+Other third party libraries that PHPBrowserBox includes also use non-restrictive licenses that allow for commercial use:
 
 - [PHP](http://www.php.net/) uses the [PHP License](http://www.php.net/license/3_01.txt)
 
@@ -45,11 +45,11 @@ Other third party libraries that PHP Desktop includes also use non-restrictive l
 PHPBrowserBox supports url rewriting via mod_rewrite apache module.
 All the php support packages support this by default.
 
-## What are other projects similar to PHP Desktop?
+## What are other projects similar to PHPBrowserBox?
 
 [PHP Desktop](https://github.com/cztomczak/phpdesktop) - PHP Desktop is an open source project founded by Czarek Tomczak in 2012 to provide a way for developing native desktop GUI applications using web technologies such as PHP, HTML5, JavaScript and SQLite.
 
-[ExeOutput](http://www.exeoutput.com/) (commercial) - supports IE and Chrome. This project wasn't updated since a year and the latest version available embeds and old version of Chrome (21.x). It embeds PHP using PHP API. PHP scripts are embedded in exe and may optionally be encoded using bcompiler (up to PHP 5.3 only). It does not serve webpages through CGI/webserver like PHP Desktop does, so memory leaks may be an issue. Embedding PHP interpreter through PHP API has disadvantages, some features work differently. There may be issues with uploads, output buffering, includes, paths and others. There are issues with running more than one php script simultaneously. Some php extensions may not work.
+[ExeOutput](http://www.exeoutput.com/) (commercial) - supports IE and Chrome. This project wasn't updated since a year and the latest version available embeds and old version of Chrome (21.x). It embeds PHP using PHP API. PHP scripts are embedded in exe and may optionally be encoded using bcompiler (up to PHP 5.3 only). It does not serve webpages through CGI/webserver like PHPBrowserBox does, so memory leaks may be an issue. Embedding PHP interpreter through PHP API has disadvantages, some features work differently. There may be issues with uploads, output buffering, includes, paths and others. There are issues with running more than one php script simultaneously. Some php extensions may not work.
 
 [TideSDK](https://github.com/TideSDK/TideSDK/wiki/Using-TideSDK-with-PHP) (beta) - embeds the Webkit engine. No webserver is running, embedding is done using PHP API. PHP is embedded on a webpage similarly to a javascript language, so it can interact with DOM. The downside of that is that it requires you to program in a certain way. Most probably you won't be able to reuse existing scripts. Frameworks like Laravel or Zend Framework won't work. This project was abandoned, the authors are working on a successor called "TideKit".
 
